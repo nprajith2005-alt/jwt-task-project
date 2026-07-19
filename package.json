@@ -1,0 +1,6 @@
+{
+  "dependencies": {
+    "mongoos": "^0.0.1-security",
+    "node": "^26.5.0"
+  }
+}
